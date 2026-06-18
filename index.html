@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peak Calories | Fitness Calorie Calculator</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-lightning-charge-fill"></i>
+                Peak Calories
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#calculator">Calculator</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+
+                <div class="col-lg-6">
+                    <h1 class="hero-title">
+                        Reach Your Fitness Goals with
+                        <span>Peak Calories</span>
+                    </h1>
+
+                    <p class="hero-text">
+                        Calculate your daily calorie needs for maintenance,
+                        cutting, or bulking using scientifically backed formulas.
+                    </p>
+
+                    <a href="#calculator" class="btn btn-primary btn-lg custom-btn">
+                        Calculate Now
+                    </a>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <div class="hero-card">
+                        <i class="bi bi-fire display-1"></i>
+                        <h3>Advanced Fitness Calculator</h3>
+                        <p>
+                            Body Fat %, Activity Level,
+                            Cutting & Bulking Recommendations
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">Why Peak Calories?</h2>
+                <p class="section-subtitle">
+                    Everything you need to plan your nutrition.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="bi bi-graph-up-arrow"></i>
+                        <h4>Accurate Calculation</h4>
+                        <p>
+                            Uses modern BMR and TDEE formulas
+                            for reliable calorie estimates.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="bi bi-arrow-repeat"></i>
+                        <h4>Metric & Imperial</h4>
+                        <p>
+                            Switch easily between kg/cm and lb/ft.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="bi bi-bullseye"></i>
+                        <h4>Goal Focused</h4>
+                        <p>
+                            Maintenance, Cutting and Bulking
+                            recommendations included.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Calculator -->
+    <section id="calculator" class="calculator-section py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">Calorie Calculator</h2>
+                <p class="section-subtitle">
+                    Enter your fitness information below.
+                </p>
+            </div>
+
+            <div class="calculator-card">
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <label class="form-label">Age</label>
+                        <input type="number" class="form-control" id="age">
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Gender</label>
+                        <select class="form-select" id="gender">
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label">Unit System</label>
+                        <select class="form-select" id="unit">
+                            <option value="metric">Metric</option>
+                            <option value="imperial">Imperial</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Height(cm)</label>
+                        <input type="number" class="form-control" id="height">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Weight (kg)</label>
+                        <input type="number" class="form-control" id="weight">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Body Fat %</label>
+                        <input type="number" class="form-control" id="bodyFat">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Activity Level</label>
+                        <select class="form-select" id="activity">
+                            <option value="1.2">Sedentary</option>
+                            <option value="1.375">Light Exercise</option>
+                            <option value="1.55">Moderate Exercise</option>
+                            <option value="1.725">Heavy Exercise</option>
+                            <option value="1.9">Athlete</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Goal</label>
+                        <select class="form-select" id="goal">
+                            <option value="maintain">Maintenance</option>
+                            <option value="cut">Cut</option>
+                            <option value="bulk">Bulk</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">
+                            Weekly Change Target
+                        </label>
+
+                        <select class="form-select" id="weeklyTarget">
+                            <option value="0.25">0.25 kg/week</option>
+                            <option value="0.5">0.5 kg/week</option>
+                            <option value="0.75">0.75 kg/week</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-4">
+                    <button class="btn btn-primary btn-lg custom-btn" id="calculateBtn">
+                        Calculate Calories
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Results -->
+            <div id="resultSection" class="result-card mt-5 d-none">
+
+                <h3 class="text-center mb-4">
+                    Your Results
+                </h3>
+
+                <div class="row text-center">
+
+                    <div class="col-md-4">
+                        <div class="result-box">
+                            <h5>Maintenance</h5>
+                            <h2 id="maintenanceCalories">0</h2>
+                            <p>Calories/day</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="result-box">
+                            <h5>Cutting</h5>
+                            <h2 id="cutCalories">0</h2>
+                            <p>Calories/day</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="result-box">
+                            <h5>Bulking</h5>
+                            <h2 id="bulkCalories">0</h2>
+                            <p>Calories/day</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="recommendation mt-4">
+                    <h4>Recommendation</h4>
+                    <p id="recommendationText"></p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="accordion" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button">
+                            What is TDEE?
+                        </button>
+                    </h2>
+
+                    <div class="accordion-collapse collapse show">
+                        <div class="accordion-body">
+                            TDEE stands for Total Daily Energy Expenditure,
+                            representing the calories you burn each day.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed">
+                            How accurate is this calculator?
+                        </button>
+                    </h2>
+
+                    <div class="accordion-collapse collapse">
+                        <div class="accordion-body">
+                            It provides estimates based on scientifically
+                            accepted formulas and activity multipliers.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+
+            <h4>Peak Calories</h4>
+
+            <p>
+                Built for fitness enthusiasts who want
+                accurate calorie planning.
+            </p>
+
+            <small>
+                © 2026 Peak Calories. All rights reserved.
+            </small>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
